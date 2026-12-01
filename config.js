@@ -1,6 +1,6 @@
-// The ONLY file to edit when things change (links, e-mail). Empty = the button shows "coming soon".
+﻿// The ONLY file to edit when things change (links, e-mail). Empty = the button shows "coming soon".
 window.SITE = {
-  download_url: "/Sentinela.exe",        // e.g. "https://github.com/<user>/sentinela/releases/latest/download/Sentinela.exe"
+  download_url: "Sentinela.exe",        // e.g. "https://github.com/<user>/sentinela/releases/latest/download/Sentinela.exe"
   download_size: "8,7 MB",
   version: "1.0",
   support_email: "mauromelox@gmail.com",       // e.g. "sentinela.ajuda@gmail.com"
