@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://miluminaty.github.io/sentinela/sitemap.xml
