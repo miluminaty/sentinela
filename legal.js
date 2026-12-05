@@ -1,3 +1,5 @@
+// Anti-clickjacking: GitHub Pages cannot send frame-ancestors, so refuse to be shown inside another site's frame.
+if (window.top !== window.self) { try { window.top.location.replace(window.location.href); } catch (e) { document.documentElement.style.display = "none"; } }
 // Legal pages: show the visitor's language (PT / EN / FR; other languages see English). Seller data from config.js.
 (function () {
   const have = ["pt", "en", "fr"];

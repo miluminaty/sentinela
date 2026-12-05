@@ -1,3 +1,5 @@
+// Anti-clickjacking: GitHub Pages cannot send frame-ancestors, so refuse to be shown inside another site's frame.
+if (window.top !== window.self) { try { window.top.location.replace(window.location.href); } catch (e) { document.documentElement.style.display = "none"; } }
 // Sentinela website: language (auto + manual), buy / download links from config.js. No trackers, no cookies.
 const T = {
 pt: {

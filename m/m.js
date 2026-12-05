@@ -2,6 +2,8 @@
 // Content (entry doors, hacked accounts, stolen phone) comes from the desktop app's own texts: data/<lang>.json,
 // built by tools/build_mobile.py. Only the interface words below are written here.
 "use strict";
+// Anti-clickjacking: GitHub Pages cannot send frame-ancestors, so refuse to be shown inside another site's frame.
+if (window.top !== window.self) { try { window.top.location.replace(window.location.href); } catch (e) { document.documentElement.style.display = "none"; } }
 const UI = {
  pt:{ios_code:"O iPhone não deixa marcar códigos com * e # a partir de uma página. O código {c} foi copiado: abra a app Telefone › Teclado, escreva {c} e toque no botão verde de ligar.",title:"Sentinela no telemóvel",sub:"Feche as portas por onde entram espiões e piratas no seu iPhone ou Android — passo a passo, de graça.",
   done_of:"{a} de {b} proteções feitas",all:"Todas",g_phone:"Telemóvel",g_account:"Contas",g_home:"Casa e Wi-Fi",g_pc:"Computador",
