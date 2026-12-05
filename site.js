@@ -1,10 +1,10 @@
 // Sentinela website: language (auto + manual), buy / download links from config.js. No trackers, no cookies.
 const T = {
 pt: {
- nav_feat:"Funcionalidades", nav_plans:"Planos", nav_faq:"Perguntas", nav_dl:"Descarregar",
+ nav_feat:"Funcionalidades", nav_plans:"Planos", nav_faq:"Perguntas", nav_dl:"Baixar",
  hero_h:"Foi espiado ou pirateado? Descubra — e descubra de onde veio o ataque.",
  hero_p:"O Sentinela analisa o seu computador, iPhone e Android como fazem os profissionais de segurança, explica tudo em linguagem simples e ajuda-o a proteger-se e a apresentar queixa.",
- cta_dl:"Descarregar grátis para Windows", cta_dl_short:"Descarregar", cta_plans:"Ver planos",
+ cta_dl:"Baixar", cta_dl_short:"Baixar", cta_plans:"Ver planos",
  hero_note:"Windows 10 e 11 · Mac em breve · iPhone e Android analisados a partir do computador",
  trust1:"🔒 Tudo corre no seu computador — nada sobre si é enviado", trust2:"🧬 Listas de spyware da Amnistia Internacional, Citizen Lab e Kaspersky", trust3:"🌐 7 línguas",
  feat_h:"O que o Sentinela faz",
@@ -18,7 +18,7 @@ pt: {
  f8t:"Vigilância em tempo real (PREMIUM)", f8p:"Alerta no ecrã quando aparece uma ferramenta de hacker, uma ligação suspeita ou um aparelho novo na rede.",
  f9t:"Palavras-passe roubadas", f9p:"Verifica se uma palavra-passe apareceu em fugas de dados — sem a enviar para a internet.",
  f10t:"Prova que funciona", f10p:"Autoteste com rastos reais de Pegasus, Predator e apps espiãs: veja com os seus olhos que os detetores funcionam.",
- how_h:"Como funciona", s1t:"Descarregue e abra", s1p:"Um programa para Windows. Abre no seu navegador, mas tudo corre no seu computador.",
+ how_h:"Como funciona", s1t:"Baixe e abra", s1p:"Um programa para Windows. Abre no seu navegador, mas tudo corre no seu computador.",
  s2t:"Analise", s2p:"Computador em 1 a 15 minutos. iPhone por QR code, Android por cabo.", s3t:"Proteja-se", s3p:"Passos simples para resolver, recuperar contas e, se for preciso, um relatório para a polícia.",
  plans_h:"Planos", plans_p:"Comece grátis. Pague só se precisar dos detalhes e das soluções.",
  p_free_n:"Grátis", free1:"Análise completa do computador", free2:"Nota de segurança e lista dos problemas", free3:"Guias: conta pirateada, portas de entrada, telemóvel roubado",
@@ -36,9 +36,9 @@ pt: {
  q4:"Preciso de saber de informática?", a4:"Não. Tudo é explicado em linguagem simples, passo a passo, em 7 línguas.",
  q5:"Posso cancelar ou pedir reembolso?", a5:"As assinaturas cancelam-se a qualquer momento e deixam de ser cobradas no mês seguinte. As condições de reembolso estão nos Termos de venda.",
  q6:"Funciona no Mac?", a6:"A versão para Mac está em testes e chega em breve.",
- dl_h:"Descarregar o Sentinela", dl_p:"Grátis. Ative um plano a qualquer momento com a chave que recebe por e-mail depois da compra.",
+ dl_h:"Baixar o Sentinela", dl_p:"Grátis. Ative um plano a qualquer momento com a chave que recebe por e-mail depois da compra.",
  dl_req:"Windows 10 ou 11 (64 bits).", dl_soon:"O download estará disponível em breve.",
- dl_warn:"⚠️ Na primeira vez, o Windows pode mostrar «O Windows protegeu o computador», porque o Sentinela ainda não tem um certificado comercial. Clique em «Mais informações» › «Executar mesmo assim». Descarregue sempre só deste site.",
+ dl_warn:"⚠️ Na primeira vez, o Windows pode mostrar «O Windows protegeu o computador», porque o Sentinela ainda não tem um certificado comercial. Clique em «Mais informações» › «Executar mesmo assim». Baixe sempre só deste site.",
  foot_priv:"Privacidade", foot_terms:"Termos de venda", foot_legal:"Aviso legal", foot_contact:"Contacto",
  foot_note:"O Sentinela não está associado à Apple, Google, Meta nem à Amnistia Internacional."
 },
@@ -330,49 +330,49 @@ nl: {see_h:"Zie wat u krijgt — gratis",
 for (const l of LANGS) Object.assign(T[l], EXTRA[l] || {});
 // Every device: Windows, Mac and a phone web app (no app store)
 const EXTRA2 = {
-pt:{cta_dl:"Descarregar a app grátis", cta_phone:"Abrir a app no telemóvel", hero_note:"Windows · Mac · iPhone e Android",
+pt:{cta_dl:"Baixar", cta_phone:"Baixar", hero_note:"Windows · Mac · iPhone e Android",
  s1p:"Uma app para Windows e Mac, e uma versão para o telemóvel que se instala a partir deste site. Tudo corre no seu aparelho.",
  q6:"Funciona no Mac e no telemóvel?", a6:"Sim. A versão para Mac é nova (beta): se algo não funcionar, diga-nos. No iPhone e no Android, a app instala-se a partir deste site, sem loja de apps. A análise a fundo do telemóvel faz-se ligando-o ao computador.",
  dl_other:"Outros aparelhos:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Mac Intel", os_phone:"iPhone e Android",
  req_mac:"macOS 11 ou mais recente · beta", req_phone:"iPhone e Android · grátis · sem loja de apps",
- warn_mac:"⚠️ Na primeira vez, o Mac pode dizer que não consegue verificar o programador, porque o Sentinela ainda não tem um certificado da Apple. Abra Definições do Sistema › Privacidade e Segurança e clique em «Abrir mesmo assim». Descarregue sempre só deste site.",
+ warn_mac:"⚠️ Na primeira vez, o Mac pode dizer que não consegue verificar o programador, porque o Sentinela ainda não tem um certificado da Apple. Abra Definições do Sistema › Privacidade e Segurança e clique em «Abrir mesmo assim». Baixe sempre só deste site.",
  warn_phone:"Abra a página e toque em «Instalar»: o ícone do Sentinela fica no ecrã principal, como uma app. A análise a fundo do telemóvel (espiões como o Pegasus) faz-se no computador."},
-en:{cta_dl:"Download the app for free", cta_phone:"Open the app on your phone", hero_note:"Windows · Mac · iPhone and Android",
+en:{cta_dl:"Download", cta_phone:"Download", hero_note:"Windows · Mac · iPhone and Android",
  s1p:"An app for Windows and Mac, plus a phone version you install from this site. Everything runs on your device.",
  q6:"Does it work on Mac and on phones?", a6:"Yes. The Mac version is new (beta): if something doesn't work, tell us. On iPhone and Android, the app installs from this site, with no app store. The in-depth phone check is done by connecting the phone to a computer.",
  dl_other:"Other devices:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Intel Mac", os_phone:"iPhone and Android",
  req_mac:"macOS 11 or later · beta", req_phone:"iPhone and Android · free · no app store",
  warn_mac:"⚠️ The first time, your Mac may say it can't verify the developer, because Sentinela doesn't have an Apple certificate yet. Open System Settings › Privacy & Security and click «Open Anyway». Only ever download from this site.",
  warn_phone:"Open the page and tap «Install»: the Sentinela icon goes on your home screen, like an app. The in-depth phone check (spyware such as Pegasus) is done on a computer."},
-es:{cta_dl:"Descargar la app gratis", cta_phone:"Abrir la app en el móvil", hero_note:"Windows · Mac · iPhone y Android",
+es:{cta_dl:"Descargar", cta_phone:"Descargar", hero_note:"Windows · Mac · iPhone y Android",
  s1p:"Una app para Windows y Mac, y una versión para el móvil que se instala desde este sitio. Todo funciona en su aparato.",
  q6:"¿Funciona en Mac y en el móvil?", a6:"Sí. La versión para Mac es nueva (beta): si algo no funciona, díganoslo. En iPhone y Android, la app se instala desde este sitio, sin tienda de apps. El análisis a fondo del móvil se hace conectándolo al ordenador.",
  dl_other:"Otros aparatos:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Mac Intel", os_phone:"iPhone y Android",
  req_mac:"macOS 11 o posterior · beta", req_phone:"iPhone y Android · gratis · sin tienda de apps",
  warn_mac:"⚠️ La primera vez, el Mac puede decir que no puede verificar al desarrollador, porque Sentinela aún no tiene un certificado de Apple. Abra Ajustes del Sistema › Privacidad y seguridad y haga clic en «Abrir igualmente». Descargue siempre solo desde este sitio.",
  warn_phone:"Abra la página y toque «Instalar»: el icono de Sentinela queda en la pantalla de inicio, como una app. El análisis a fondo del móvil (espías como Pegasus) se hace en el ordenador."},
-fr:{cta_dl:"Télécharger l'app gratuitement", cta_phone:"Ouvrir l'app sur le téléphone", hero_note:"Windows · Mac · iPhone et Android",
+fr:{cta_dl:"Télécharger", cta_phone:"Télécharger", hero_note:"Windows · Mac · iPhone et Android",
  s1p:"Une app pour Windows et Mac, et une version pour le téléphone qui s'installe depuis ce site. Tout fonctionne sur votre appareil.",
  q6:"Ça marche sur Mac et sur téléphone ?", a6:"Oui. La version Mac est nouvelle (bêta) : si quelque chose ne marche pas, dites-le-nous. Sur iPhone et Android, l'app s'installe depuis ce site, sans magasin d'apps. L'analyse approfondie du téléphone se fait en le branchant à un ordinateur.",
  dl_other:"Autres appareils :", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Mac Intel", os_phone:"iPhone et Android",
  req_mac:"macOS 11 ou plus récent · bêta", req_phone:"iPhone et Android · gratuit · sans magasin d'apps",
  warn_mac:"⚠️ La première fois, le Mac peut dire qu'il ne peut pas vérifier le développeur, car Sentinela n'a pas encore de certificat Apple. Ouvrez Réglages Système › Confidentialité et sécurité et cliquez sur «Ouvrir quand même». Téléchargez toujours uniquement depuis ce site.",
  warn_phone:"Ouvrez la page et touchez «Installer» : l'icône de Sentinela s'ajoute à l'écran d'accueil, comme une app. L'analyse approfondie du téléphone (espions comme Pegasus) se fait sur ordinateur."},
-de:{cta_dl:"App kostenlos herunterladen", cta_phone:"App auf dem Handy öffnen", hero_note:"Windows · Mac · iPhone und Android",
+de:{cta_dl:"Herunterladen", cta_phone:"Herunterladen", hero_note:"Windows · Mac · iPhone und Android",
  s1p:"Eine App für Windows und Mac, dazu eine Handy-Version, die Sie von dieser Website installieren. Alles läuft auf Ihrem Gerät.",
  q6:"Funktioniert es auf dem Mac und auf dem Handy?", a6:"Ja. Die Mac-Version ist neu (Beta): Wenn etwas nicht funktioniert, sagen Sie es uns. Auf iPhone und Android wird die App von dieser Website installiert, ohne App-Store. Die gründliche Handy-Prüfung erfolgt, indem Sie das Handy mit einem Computer verbinden.",
  dl_other:"Andere Geräte:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Intel-Mac", os_phone:"iPhone und Android",
  req_mac:"macOS 11 oder neuer · Beta", req_phone:"iPhone und Android · kostenlos · ohne App-Store",
  warn_mac:"⚠️ Beim ersten Mal meldet der Mac eventuell, dass der Entwickler nicht überprüft werden kann, weil Sentinela noch kein Apple-Zertifikat hat. Öffnen Sie Systemeinstellungen › Datenschutz & Sicherheit und klicken Sie auf «Dennoch öffnen». Laden Sie nur von dieser Website herunter.",
  warn_phone:"Öffnen Sie die Seite und tippen Sie auf «Installieren»: Das Sentinela-Symbol erscheint auf dem Startbildschirm, wie eine App. Die gründliche Handy-Prüfung (Spionagesoftware wie Pegasus) erfolgt am Computer."},
-it:{cta_dl:"Scarica l'app gratis", cta_phone:"Apri l'app sul telefono", hero_note:"Windows · Mac · iPhone e Android",
+it:{cta_dl:"Scarica", cta_phone:"Scarica", hero_note:"Windows · Mac · iPhone e Android",
  s1p:"Un'app per Windows e Mac, più una versione per il telefono che si installa da questo sito. Tutto funziona sul tuo dispositivo.",
  q6:"Funziona su Mac e sul telefono?", a6:"Sì. La versione per Mac è nuova (beta): se qualcosa non funziona, diccelo. Su iPhone e Android, l'app si installa da questo sito, senza app store. L'analisi approfondita del telefono si fa collegandolo a un computer.",
  dl_other:"Altri dispositivi:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Mac Intel", os_phone:"iPhone e Android",
  req_mac:"macOS 11 o successivo · beta", req_phone:"iPhone e Android · gratis · senza app store",
  warn_mac:"⚠️ La prima volta, il Mac può dire che non riesce a verificare lo sviluppatore, perché Sentinela non ha ancora un certificato Apple. Apri Impostazioni di Sistema › Privacy e sicurezza e clicca «Apri comunque». Scarica sempre solo da questo sito.",
  warn_phone:"Apri la pagina e tocca «Installa»: l'icona di Sentinela va nella schermata Home, come un'app. L'analisi approfondita del telefono (spyware come Pegasus) si fa sul computer."},
-nl:{cta_dl:"De app gratis downloaden", cta_phone:"De app openen op je telefoon", hero_note:"Windows · Mac · iPhone en Android",
+nl:{cta_dl:"Downloaden", cta_phone:"Downloaden", hero_note:"Windows · Mac · iPhone en Android",
  s1p:"Een app voor Windows en Mac, plus een telefoonversie die je vanaf deze site installeert. Alles draait op je eigen toestel.",
  q6:"Werkt het op een Mac en op de telefoon?", a6:"Ja. De Mac-versie is nieuw (bèta): als iets niet werkt, laat het ons weten. Op iPhone en Android installeer je de app vanaf deze site, zonder app store. De grondige telefooncontrole gebeurt door de telefoon op een computer aan te sluiten.",
  dl_other:"Andere toestellen:", os_win:"Windows", os_mac:"Mac (Apple M1–M4)", os_intel:"Intel-Mac", os_phone:"iPhone en Android",
@@ -432,6 +432,11 @@ function apply(lang){
     a.classList.toggle("hide", !url || os === DEVICE);
     if (url) a.href = url;
   });
+  if (DEVICE === "phone" && URLS.phone) {
+    const inst = URLS.phone + (URLS.phone.includes("?") ? "&" : "?") + "install=1";
+    if (dl) dl.href = inst;
+    document.querySelectorAll('a[href="#download"]').forEach(a => { a.href = inst; });
+  }
   document.querySelectorAll("[data-dev]").forEach(e => e.classList.toggle("hide", e.dataset.dev !== DEVICE));
   const mail = document.getElementById("mail");
   if (mail) { if (S.support_email) mail.href = "mailto:" + S.support_email; else mail.style.display = "none"; }

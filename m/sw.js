@@ -1,6 +1,6 @@
 // Offline support: network first (always the newest texts), cached copy when there is no signal.
-const CACHE = "sentinela-m-v1";
-const SHELL = ["./", "index.html", "m.css?v=1", "m.js?v=1", "manifest.webmanifest", "icon-192.png", "../logo.svg"];
+const CACHE = "sentinela-m-v2";
+const SHELL = ["./", "index.html", "m.css?v=2", "m.js?v=2", "check.js?v=2", "manifest.webmanifest", "icon-192.png", "../logo.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));

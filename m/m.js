@@ -10,7 +10,7 @@ const UI = {
   sos_h:"Pirataram uma conta sua?",sos_p:"Escolha a conta. Abra a página oficial para a recuperar ou bloquear e siga os passos pela ordem — de preferência noutro aparelho de confiança.",
   official:"Páginas oficiais",steps:"Passos, por ordem",
   pc_h:"Análise completa no computador",pc_p:"Nenhuma app consegue ver o interior de um iPhone: a Apple não deixa. Para procurar espiões a sério (Pegasus, Predator, apps de espionagem), use o Sentinela num computador: analisa o iPhone pela cópia de segurança e o Android por cabo.",
-  pc_btn:"Descarregar a app para o computador",pc_note:"Para Windows e Mac.",
+  pc_btn:"Baixar",pc_note:"Para Windows e Mac.",
   codes_h:"Códigos rápidos: alguém desvia as suas chamadas?",codes_p:"Toque num código para o marcar. O telemóvel mostra se há desvios ativos.",
   c21:"Todos os desvios",c62:"Se não atender / sem rede",c67:"Se estiver ocupado",c61:"Se não responder",c002:"Cancelar todos os desvios",
   install_t:"Instale o Sentinela no ecrã principal",install_s:"Grátis, sem loja de apps.",install:"Instalar",ok:"Percebi",
@@ -25,7 +25,7 @@ const UI = {
   sos_h:"Has one of your accounts been hacked?",sos_p:"Choose the account. Open the official page to recover or lock it, and follow the steps in order — ideally from another trusted device.",
   official:"Official pages",steps:"Steps, in order",
   pc_h:"Full scan on a computer",pc_p:"No app can look inside an iPhone: Apple doesn't allow it. To search for real spyware (Pegasus, Predator, spy apps), use Sentinela on a computer: it checks the iPhone through its backup and Android over a cable.",
-  pc_btn:"Download the app for your computer",pc_note:"For Windows and Mac.",
+  pc_btn:"Download",pc_note:"For Windows and Mac.",
   codes_h:"Quick codes: is someone diverting your calls?",codes_p:"Tap a code to dial it. Your phone shows whether any forwarding is active.",
   c21:"All forwarding",c62:"When unreachable",c67:"When busy",c61:"When not answered",c002:"Cancel all forwarding",
   install_t:"Install Sentinela on your home screen",install_s:"Free, no app store.",install:"Install",ok:"Got it",
@@ -40,7 +40,7 @@ const UI = {
   sos_h:"¿Le han pirateado una cuenta?",sos_p:"Elija la cuenta. Abra la página oficial para recuperarla o bloquearla y siga los pasos en orden — mejor desde otro aparato de confianza.",
   official:"Páginas oficiales",steps:"Pasos, en orden",
   pc_h:"Análisis completo en el ordenador",pc_p:"Ninguna app puede ver el interior de un iPhone: Apple no lo permite. Para buscar espías de verdad (Pegasus, Predator, apps espía), use Sentinela en un ordenador: analiza el iPhone por la copia de seguridad y el Android por cable.",
-  pc_btn:"Descargar la app para el ordenador",pc_note:"Para Windows y Mac.",
+  pc_btn:"Descargar",pc_note:"Para Windows y Mac.",
   codes_h:"Códigos rápidos: ¿alguien desvía sus llamadas?",codes_p:"Toque un código para marcarlo. El móvil muestra si hay desvíos activos.",
   c21:"Todos los desvíos",c62:"Sin cobertura",c67:"Si está ocupado",c61:"Si no contesta",c002:"Cancelar todos los desvíos",
   install_t:"Instale Sentinela en la pantalla de inicio",install_s:"Gratis, sin tienda de apps.",install:"Instalar",ok:"Entendido",
@@ -55,7 +55,7 @@ const UI = {
   sos_h:"Un de vos comptes a été piraté ?",sos_p:"Choisissez le compte. Ouvrez la page officielle pour le récupérer ou le bloquer et suivez les étapes dans l'ordre — de préférence depuis un autre appareil de confiance.",
   official:"Pages officielles",steps:"Étapes, dans l'ordre",
   pc_h:"Analyse complète sur ordinateur",pc_p:"Aucune app ne peut voir l'intérieur d'un iPhone : Apple ne le permet pas. Pour chercher de vrais logiciels espions (Pegasus, Predator, apps espionnes), utilisez Sentinela sur un ordinateur : il analyse l'iPhone via sa sauvegarde et l'Android par câble.",
-  pc_btn:"Télécharger l'app pour l'ordinateur",pc_note:"Pour Windows et Mac.",
+  pc_btn:"Télécharger",pc_note:"Pour Windows et Mac.",
   codes_h:"Codes rapides : quelqu'un renvoie-t-il vos appels ?",codes_p:"Touchez un code pour le composer. Le téléphone indique si des renvois sont actifs.",
   c21:"Tous les renvois",c62:"Si injoignable",c67:"Si occupé",c61:"Si pas de réponse",c002:"Annuler tous les renvois",
   install_t:"Installez Sentinela sur l'écran d'accueil",install_s:"Gratuit, sans magasin d'apps.",install:"Installer",ok:"Compris",
@@ -70,7 +70,7 @@ const UI = {
   sos_h:"Wurde eines Ihrer Konten gehackt?",sos_p:"Wählen Sie das Konto. Öffnen Sie die offizielle Seite, um es wiederherzustellen oder zu sperren, und folgen Sie den Schritten der Reihe nach — am besten von einem anderen vertrauenswürdigen Gerät.",
   official:"Offizielle Seiten",steps:"Schritte, der Reihe nach",
   pc_h:"Vollanalyse am Computer",pc_p:"Keine App kann in ein iPhone hineinsehen: Apple erlaubt es nicht. Um echte Spionagesoftware zu suchen (Pegasus, Predator, Spionage-Apps), nutzen Sie Sentinela am Computer: Es prüft das iPhone über das Backup und Android per Kabel.",
-  pc_btn:"App für den Computer herunterladen",pc_note:"Für Windows und Mac.",
+  pc_btn:"Herunterladen",pc_note:"Für Windows und Mac.",
   codes_h:"Schnellcodes: Leitet jemand Ihre Anrufe um?",codes_p:"Tippen Sie auf einen Code, um ihn zu wählen. Das Handy zeigt, ob Umleitungen aktiv sind.",
   c21:"Alle Umleitungen",c62:"Wenn nicht erreichbar",c67:"Wenn besetzt",c61:"Wenn keine Antwort",c002:"Alle Umleitungen löschen",
   install_t:"Sentinela auf dem Startbildschirm installieren",install_s:"Kostenlos, ohne App-Store.",install:"Installieren",ok:"Verstanden",
@@ -85,7 +85,7 @@ const UI = {
   sos_h:"Ti hanno violato un account?",sos_p:"Scegli l'account. Apri la pagina ufficiale per recuperarlo o bloccarlo e segui i passi in ordine — meglio da un altro dispositivo di fiducia.",
   official:"Pagine ufficiali",steps:"Passi, in ordine",
   pc_h:"Analisi completa sul computer",pc_p:"Nessuna app può vedere l'interno di un iPhone: Apple non lo permette. Per cercare spyware veri (Pegasus, Predator, app spia), usa Sentinela su un computer: analizza l'iPhone tramite il backup e l'Android via cavo.",
-  pc_btn:"Scarica l'app per il computer",pc_note:"Per Windows e Mac.",
+  pc_btn:"Scarica",pc_note:"Per Windows e Mac.",
   codes_h:"Codici rapidi: qualcuno devia le tue chiamate?",codes_p:"Tocca un codice per comporlo. Il telefono mostra se ci sono deviazioni attive.",
   c21:"Tutte le deviazioni",c62:"Se non raggiungibile",c67:"Se occupato",c61:"Se non risponde",c002:"Annulla tutte le deviazioni",
   install_t:"Installa Sentinela nella schermata Home",install_s:"Gratis, senza app store.",install:"Installa",ok:"Ho capito",
@@ -100,7 +100,7 @@ const UI = {
   sos_h:"Is een van je accounts gehackt?",sos_p:"Kies het account. Open de officiële pagina om het te herstellen of te blokkeren en volg de stappen op volgorde — liefst vanaf een ander vertrouwd apparaat.",
   official:"Officiële pagina's",steps:"Stappen, op volgorde",
   pc_h:"Volledige scan op de computer",pc_p:"Geen enkele app kan in een iPhone kijken: Apple staat het niet toe. Om echte spyware te zoeken (Pegasus, Predator, spionage-apps), gebruik je Sentinela op een computer: die controleert de iPhone via de back-up en Android via een kabel.",
-  pc_btn:"App voor de computer downloaden",pc_note:"Voor Windows en Mac.",
+  pc_btn:"Downloaden",pc_note:"Voor Windows en Mac.",
   codes_h:"Snelle codes: schakelt iemand je oproepen door?",codes_p:"Tik op een code om ze te bellen. Je telefoon toont of er doorschakelingen actief zijn.",
   c21:"Alle doorschakelingen",c62:"Bij onbereikbaar",c67:"Bij in gesprek",c61:"Bij geen antwoord",c002:"Alle doorschakelingen wissen",
   install_t:"Installeer Sentinela op je beginscherm",install_s:"Gratis, zonder app store.",install:"Installeren",ok:"Begrepen",
@@ -277,4 +277,9 @@ addEventListener("appinstalled", () => $("#install").classList.add("hide"));
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
 const start = (location.hash || "").slice(1);
-load(lang).then(() => { if (["sos", "stolen", "pc"].includes(start)) show(start); });
+load(lang).then(() => { if (["prot", "sos", "stolen", "pc"].includes(start)) show(start); });
+// arrived from the site's download button (?install=1): open the install help straight away
+if (new URLSearchParams(location.search).has("install") && !standalone) {
+  store.set("installClosed", false); $("#install").classList.remove("hide");
+  if (inApp) sheet(u("webview")); else if (isIOS) sheet(u("ios"));
+}
