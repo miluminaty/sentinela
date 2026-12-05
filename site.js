@@ -22,7 +22,7 @@ pt: {
  s2t:"Analise", s2p:"Computador em 1 a 15 minutos. iPhone por QR code, Android por cabo.", s3t:"Proteja-se", s3p:"Passos simples para resolver, recuperar contas e, se for preciso, um relatório para a polícia.",
  plans_h:"Planos", plans_p:"Comece grátis. Pague só se precisar dos detalhes e das soluções.",
  p_free_n:"Grátis", free1:"Análise completa do computador", free2:"Nota de segurança e lista dos problemas", free3:"Guias: conta pirateada, portas de entrada, telemóvel roubado",
- once:"uma vez", month:"/mês", popular:"Mais escolhido", buy:"Comprar", soon:"Em breve",
+ once:"uma vez", month:"/mês", popular:"Recomendado", buy:"Comprar", soon:"Em breve",
  one1:"Tudo do plano grátis", one2:"Uma análise profunda com todos os detalhes e soluções", one3:"Rastreio do atacante e relatório para a polícia", one4:"1 computador",
  pro1:"Todos os detalhes, análises ilimitadas", pro2:"Vigilância em tempo real", pro3:"Histórico de 30 dias", pro4:"Rastreio do atacante e relatórios", pro5:"Até 3 computadores",
  prem_watch:"Vigilância diária em tempo real", prem1:"Tudo do PRO", prem2:"Histórico de 1 ano", prem3:"Até 10 computadores", prem4:"Apoio prioritário",
@@ -64,7 +64,7 @@ en: {
  s2t:"Scan", s2p:"Computer in 1 to 15 minutes. iPhone via QR code, Android via cable.", s3t:"Protect yourself", s3p:"Simple steps to fix things, recover accounts and, if needed, a report for the police.",
  plans_h:"Plans", plans_p:"Start for free. Pay only if you need the details and the fixes.",
  p_free_n:"Free", free1:"Full computer scan", free2:"Security score and list of problems", free3:"Guides: hacked account, ways in, stolen phone",
- once:"one-time", month:"/month", popular:"Most popular", buy:"Buy", soon:"Coming soon",
+ once:"one-time", month:"/month", popular:"Recommended", buy:"Buy", soon:"Coming soon",
  one1:"Everything in Free", one2:"One deep scan with every detail and fix", one3:"Attacker trace and police report", one4:"1 computer",
  pro1:"All details, unlimited scans", pro2:"Real-time watch", pro3:"30-day history", pro4:"Attacker tracing and reports", pro5:"Up to 3 computers",
  prem_watch:"Daily real-time watch", prem1:"Everything in PRO", prem2:"1-year history", prem3:"Up to 10 computers", prem4:"Priority support",
@@ -106,7 +106,7 @@ es: {
  s2t:"Analice", s2p:"Ordenador en 1 a 15 minutos. iPhone por código QR, Android por cable.", s3t:"Protéjase", s3p:"Pasos sencillos para resolver, recuperar cuentas y, si hace falta, un informe para la policía.",
  plans_h:"Planes", plans_p:"Empiece gratis. Pague solo si necesita los detalles y las soluciones.",
  p_free_n:"Gratis", free1:"Análisis completo del ordenador", free2:"Nota de seguridad y lista de problemas", free3:"Guías: cuenta pirateada, puertas de entrada, móvil robado",
- once:"pago único", month:"/mes", popular:"El más elegido", buy:"Comprar", soon:"Próximamente",
+ once:"pago único", month:"/mes", popular:"Recomendado", buy:"Comprar", soon:"Próximamente",
  one1:"Todo lo del plan gratis", one2:"Un análisis profundo con todos los detalles y soluciones", one3:"Rastreo del atacante e informe para la policía", one4:"1 ordenador",
  pro1:"Todos los detalles, análisis ilimitados", pro2:"Vigilancia en tiempo real", pro3:"Historial de 30 días", pro4:"Rastreo del atacante e informes", pro5:"Hasta 3 ordenadores",
  prem_watch:"Vigilancia diaria en tiempo real", prem1:"Todo lo del PRO", prem2:"Historial de 1 año", prem3:"Hasta 10 ordenadores", prem4:"Soporte prioritario",
@@ -148,7 +148,7 @@ fr: {
  s2t:"Analysez", s2p:"Ordinateur en 1 à 15 minutes. iPhone par QR code, Android par câble.", s3t:"Protégez-vous", s3p:"Des étapes simples pour corriger, récupérer vos comptes et, si besoin, un rapport pour la police.",
  plans_h:"Offres", plans_p:"Commencez gratuitement. Payez seulement si vous avez besoin des détails et des solutions.",
  p_free_n:"Gratuit", free1:"Analyse complète de l'ordinateur", free2:"Note de sécurité et liste des problèmes", free3:"Guides : compte piraté, portes d'entrée, téléphone volé",
- once:"une fois", month:"/mois", popular:"Le plus choisi", buy:"Acheter", soon:"Bientôt",
+ once:"une fois", month:"/mois", popular:"Recommandé", buy:"Acheter", soon:"Bientôt",
  one1:"Tout le gratuit", one2:"Une analyse approfondie avec tous les détails et solutions", one3:"Traçage de l'attaquant et rapport pour la police", one4:"1 ordinateur",
  pro1:"Tous les détails, analyses illimitées", pro2:"Surveillance en temps réel", pro3:"Historique de 30 jours", pro4:"Traçage de l'attaquant et rapports", pro5:"Jusqu'à 3 ordinateurs",
  prem_watch:"Surveillance quotidienne en temps réel", prem1:"Tout le PRO", prem2:"Historique d'1 an", prem3:"Jusqu'à 10 ordinateurs", prem4:"Assistance prioritaire",
@@ -190,7 +190,7 @@ de: {
  s2t:"Prüfen", s2p:"Computer in 1 bis 15 Minuten. iPhone per QR-Code, Android per Kabel.", s3t:"Schützen Sie sich", s3p:"Einfache Schritte zur Behebung, Kontowiederherstellung und bei Bedarf ein Bericht für die Polizei.",
  plans_h:"Tarife", plans_p:"Starten Sie kostenlos. Zahlen Sie nur, wenn Sie die Details und Lösungen brauchen.",
  p_free_n:"Kostenlos", free1:"Vollständige Computerprüfung", free2:"Sicherheitsnote und Liste der Probleme", free3:"Ratgeber: gehacktes Konto, Einfallstore, gestohlenes Handy",
- once:"einmalig", month:"/Monat", popular:"Am beliebtesten", buy:"Kaufen", soon:"Bald verfügbar",
+ once:"einmalig", month:"/Monat", popular:"Empfohlen", buy:"Kaufen", soon:"Bald verfügbar",
  one1:"Alles aus Kostenlos", one2:"Eine gründliche Prüfung mit allen Details und Lösungen", one3:"Verfolgung des Angreifers und Polizeibericht", one4:"1 Computer",
  pro1:"Alle Details, unbegrenzte Prüfungen", pro2:"Echtzeit-Überwachung", pro3:"30 Tage Verlauf", pro4:"Angreifer-Verfolgung und Berichte", pro5:"Bis zu 3 Computer",
  prem_watch:"Tägliche Echtzeit-Überwachung", prem1:"Alles aus PRO", prem2:"1 Jahr Verlauf", prem3:"Bis zu 10 Computer", prem4:"Bevorzugter Support",
@@ -232,7 +232,7 @@ it: {
  s2t:"Analizza", s2p:"Computer in 1–15 minuti. iPhone con codice QR, Android con cavo.", s3t:"Proteggiti", s3p:"Passaggi semplici per risolvere, recuperare gli account e, se serve, un resoconto per la polizia.",
  plans_h:"Piani", plans_p:"Inizia gratis. Paga solo se ti servono i dettagli e le soluzioni.",
  p_free_n:"Gratis", free1:"Analisi completa del computer", free2:"Voto di sicurezza ed elenco dei problemi", free3:"Guide: account violato, porte d'ingresso, telefono rubato",
- once:"una volta", month:"/mese", popular:"Il più scelto", buy:"Acquista", soon:"In arrivo",
+ once:"una volta", month:"/mese", popular:"Consigliato", buy:"Acquista", soon:"In arrivo",
  one1:"Tutto del piano gratis", one2:"Un'analisi approfondita con tutti i dettagli e le soluzioni", one3:"Tracciamento dell'attaccante e resoconto per la polizia", one4:"1 computer",
  pro1:"Tutti i dettagli, analisi illimitate", pro2:"Sorveglianza in tempo reale", pro3:"Cronologia di 30 giorni", pro4:"Tracciamento dell'attaccante e resoconti", pro5:"Fino a 3 computer",
  prem_watch:"Sorveglianza quotidiana in tempo reale", prem1:"Tutto del PRO", prem2:"Cronologia di 1 anno", prem3:"Fino a 10 computer", prem4:"Assistenza prioritaria",
@@ -274,7 +274,7 @@ nl: {
  s2t:"Controleren", s2p:"Computer in 1 tot 15 minuten. iPhone via QR-code, Android via kabel.", s3t:"Bescherm jezelf", s3p:"Eenvoudige stappen om het op te lossen, accounts terug te krijgen en zo nodig een rapport voor de politie.",
  plans_h:"Abonnementen", plans_p:"Begin gratis. Betaal alleen als je de details en oplossingen nodig hebt.",
  p_free_n:"Gratis", free1:"Volledige computercontrole", free2:"Veiligheidsscore en lijst met problemen", free3:"Gidsen: gehackt account, toegangswegen, gestolen telefoon",
- once:"eenmalig", month:"/maand", popular:"Meest gekozen", buy:"Kopen", soon:"Binnenkort",
+ once:"eenmalig", month:"/maand", popular:"Aanbevolen", buy:"Kopen", soon:"Binnenkort",
  one1:"Alles van Gratis", one2:"Eén grondige controle met alle details en oplossingen", one3:"Tracering van de aanvaller en politierapport", one4:"1 computer",
  pro1:"Alle details, onbeperkt controleren", pro2:"Realtime bewaking", pro3:"30 dagen geschiedenis", pro4:"Tracering van aanvallers en rapporten", pro5:"Tot 3 computers",
  prem_watch:"Dagelijkse realtime bewaking", prem1:"Alles van PRO", prem2:"1 jaar geschiedenis", prem3:"Tot 10 computers", prem4:"Voorrang bij ondersteuning",
@@ -296,6 +296,38 @@ nl: {
 }
 };
 const LANGS = Object.keys(T);
+// "See what you get" section (app screenshots) + free-sample line in the free plan.
+const EXTRA = {
+pt: {see_h:"Veja o que recebe — grátis",
+ see_p:"Analise o computador sem pagar nada. O problema mais grave aparece completo, com o passo a passo para resolver. Os outros detalhes abrem-se com um plano, só se quiser.",
+ see_c2:"✅ O problema mais grave, completo e grátis", see_c1:"🔒 O resto abre-se quando quiser — pagamento único ou mensal",
+ see_demo:"Imagens da app com dados de demonstração.", free4:"O problema mais grave explicado por completo, com a solução"},
+en: {see_h:"See what you get — free",
+ see_p:"Scan your computer without paying anything. The most serious problem is shown in full, with step-by-step instructions to fix it. The other details unlock with a plan, only if you want.",
+ see_c2:"✅ The most serious problem, in full and free", see_c1:"🔒 Unlock the rest whenever you want — one-time or monthly",
+ see_demo:"App screenshots with demo data.", free4:"The most serious problem fully explained, with the fix"},
+es: {see_h:"Vea lo que recibe — gratis",
+ see_p:"Analice su ordenador sin pagar nada. El problema más grave aparece completo, con el paso a paso para resolverlo. Los demás detalles se desbloquean con un plan, solo si lo desea.",
+ see_c2:"✅ El problema más grave, completo y gratis", see_c1:"🔒 El resto se desbloquea cuando quiera — pago único o mensual",
+ see_demo:"Imágenes de la app con datos de demostración.", free4:"El problema más grave explicado por completo, con la solución"},
+fr: {see_h:"Voyez ce que vous obtenez — gratuitement",
+ see_p:"Analysez votre ordinateur sans rien payer. Le problème le plus grave s'affiche en entier, avec la solution étape par étape. Les autres détails se débloquent avec une offre, seulement si vous le souhaitez.",
+ see_c2:"✅ Le problème le plus grave, complet et gratuit", see_c1:"🔒 Le reste se débloque quand vous voulez — paiement unique ou mensuel",
+ see_demo:"Captures de l'application avec des données de démonstration.", free4:"Le problème le plus grave expliqué en entier, avec la solution"},
+de: {see_h:"Sehen Sie, was Sie bekommen — kostenlos",
+ see_p:"Prüfen Sie Ihren Computer, ohne etwas zu bezahlen. Das schwerwiegendste Problem wird vollständig angezeigt, mit einer Schritt-für-Schritt-Lösung. Die übrigen Details schalten Sie mit einem Tarif frei — nur wenn Sie möchten.",
+ see_c2:"✅ Das schwerwiegendste Problem, vollständig und kostenlos", see_c1:"🔒 Den Rest schalten Sie frei, wann Sie wollen — einmalig oder monatlich",
+ see_demo:"Bilder der App mit Demo-Daten.", free4:"Das schwerwiegendste Problem vollständig erklärt, mit Lösung"},
+it: {see_h:"Guardi cosa riceve — gratis",
+ see_p:"Analizzi il computer senza pagare nulla. Il problema più grave appare completo, con la soluzione passo dopo passo. Gli altri dettagli si sbloccano con un piano, solo se lo desidera.",
+ see_c2:"✅ Il problema più grave, completo e gratis", see_c1:"🔒 Il resto si sblocca quando vuole — pagamento unico o mensile",
+ see_demo:"Immagini dell'app con dati dimostrativi.", free4:"Il problema più grave spiegato per intero, con la soluzione"},
+nl: {see_h:"Zie wat u krijgt — gratis",
+ see_p:"Scan uw computer zonder iets te betalen. Het ernstigste probleem wordt volledig getoond, met de oplossing stap voor stap. De andere details ontgrendelt u met een abonnement, alleen als u dat wilt.",
+ see_c2:"✅ Het ernstigste probleem, volledig en gratis", see_c1:"🔒 De rest ontgrendelt u wanneer u wilt — eenmalig of per maand",
+ see_demo:"Afbeeldingen van de app met demogegevens.", free4:"Het ernstigste probleem volledig uitgelegd, met de oplossing"},
+};
+for (const l of LANGS) Object.assign(T[l], EXTRA[l] || {});
 
 function pickLang(){
   const q = new URLSearchParams(location.search).get("lang");
@@ -310,6 +342,7 @@ function apply(lang){
   const d = T[lang] || T.en;
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach(el => { const k = el.dataset.i; if (d[k] != null) el.textContent = d[k]; });
+  document.querySelectorAll("img[data-shot]").forEach(i => { i.src = "img/app_" + lang + "_" + i.dataset.shot + ".jpg"; });
   const sel = document.getElementById("lang"); if (sel) sel.value = lang;
   const S = window.SITE || {};
   // buy buttons: Gumroad links from config.js, or "coming soon"
