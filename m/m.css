@@ -1,0 +1,105 @@
+:root{--bg:#030607;--card:#0a1416;--card2:#0d1b1e;--ink:#e8fffb;--mut:#8fb3ad;--line:#16302f;--brand:#3ef2d6;--brandDark:#03201c;--red:#ff4d5e;--amber:#ffb547}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  background:radial-gradient(700px 360px at 50% -80px,#0c3a36 0%,transparent 65%),var(--bg);
+  padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+a{color:var(--brand)}
+.hide{display:none!important}
+.mut{color:var(--mut)}.small{font-size:14px}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:#030607e8;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--brand);font-weight:800;letter-spacing:.14em;font-size:15px}
+select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 10px;font:inherit;font-size:14px}
+main{max-width:640px;margin:0 auto;padding:0 16px}
+h1{font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+h2{font-size:22px;margin:20px 0 6px}
+h3{font-size:17px;margin:0 0 6px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--brand);color:var(--brandDark);border-color:var(--brand);box-shadow:0 0 20px #3ef2d644}
+.btn.big{display:block;text-align:center;margin:16px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+
+/* hero + progress ring */
+.hero{display:flex;gap:16px;align-items:center;padding:20px 0 8px}
+.hero p{margin:0}
+.ring{position:relative;flex:0 0 96px;height:96px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .bgc{stroke:#12302d}
+.ring .fg{stroke:var(--brand);stroke-linecap:round;stroke-dasharray:0 100;transition:stroke-dasharray .8s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 6px #3ef2d688)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:22px}
+
+/* filter chips */
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--brand);color:var(--brandDark);border-color:var(--brand);font-weight:700}
+
+/* entry doors */
+details.vec{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 10px;overflow:hidden}
+details.vec[open]{border-color:#3ef2d655}
+details.vec summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer}
+details.vec summary::-webkit-details-marker{display:none}
+.vi{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#3ef2d612;border:1px solid #3ef2d633}
+.vn{flex:1;font-weight:700;line-height:1.3}
+.vp{flex:none;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.vp.full{color:var(--brand)}
+.vb{padding:0 14px 14px}
+.vb h4{margin:14px 0 4px;font-size:13px;color:var(--mut);font-weight:700}
+.vb p,.vb li{margin:0;color:#cfe9e4}
+.vb ul{margin:0;padding-left:18px}
+label.step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+label.step:first-of-type{border-top:0}
+label.step input{appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border-radius:7px;border:2px solid #2c5a55;background:transparent;display:grid;place-items:center;cursor:pointer}
+label.step input:checked{background:var(--brand);border-color:var(--brand)}
+label.step input:checked::after{content:"";width:6px;height:11px;border:solid var(--brandDark);border-width:0 3px 3px 0;transform:translate(0,-1px) rotate(45deg)}
+label.step input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+label.step input:checked+span{color:var(--mut);text-decoration:line-through;text-decoration-color:#3ef2d666}
+a.tel{display:inline-block;padding:0 6px;border-radius:6px;background:#3ef2d61a;text-decoration:none;font-weight:700;white-space:nowrap}
+
+/* hacked accounts */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:14px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;padding:14px 8px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.tile.on{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset}
+.tile i{font-style:normal;font-size:24px}
+.links{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.links a{display:block;padding:12px 14px;border-radius:12px;background:#3ef2d612;border:1px solid #3ef2d633;text-decoration:none;font-weight:700}
+
+/* stolen */
+.warn{background:#2b1e08;border:1px solid #5a3d0c;color:#ffd79a;border-radius:14px;padding:12px 14px;margin:12px 0;font-size:15px}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.find a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 8px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);font-weight:700;text-align:center}
+.find a i{font-style:normal;font-size:26px}
+.find a span{font-size:12px;color:var(--mut);font-weight:400}
+.q{padding:12px 0;border-top:1px solid var(--line)}
+.q b{display:block}.q div{color:var(--mut);font-size:15px}
+
+/* call-forward codes */
+.codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px}
+.codes a{display:block;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card2);text-decoration:none;text-align:center}
+.codes a b{display:block;font-size:20px;letter-spacing:.04em}
+.codes a span{font-size:12.5px;color:var(--mut)}
+
+/* install banner + sheet */
+.install{position:sticky;top:calc(53px + env(safe-area-inset-top));z-index:4;display:flex;align-items:center;gap:10px;margin:10px 12px 0;padding:10px 10px 10px 12px;border-radius:16px;background:#0b2522;border:1px solid #3ef2d655;box-shadow:0 10px 30px -10px #000}
+.install img{border-radius:10px}
+.install div{flex:1;line-height:1.25}
+.install b{display:block;font-size:14.5px}.install span{font-size:12.5px;color:var(--mut)}
+.install .btn{padding:9px 14px;font-size:14px}
+.x{background:none;border:0;color:var(--mut);font-size:24px;line-height:1;padding:4px 6px;cursor:pointer}
+.modal{position:fixed;inset:0;z-index:20;background:#000a;display:flex;align-items:flex-end;justify-content:center}
+.sheet{width:100%;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:22px 20px calc(20px + env(safe-area-inset-bottom));animation:up .25s ease-out}
+.sheet p{margin:0 0 16px;font-size:16.5px}
+.sheet .btn{width:100%}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+
+/* bottom tab bar */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(4,1fr);background:#030607f2;backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabbar button{background:none;border:0;color:var(--mut);font:inherit;font-size:11.5px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 2px;cursor:pointer;line-height:1.15}
+.tabbar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button.on{color:var(--brand)}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.privacy{text-align:center;color:var(--mut);font-size:13px;margin:26px 0 10px}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.ring .fg{transition:none}.sheet{animation:none}}

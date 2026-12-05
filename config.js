@@ -1,6 +1,9 @@
-﻿// The ONLY file to edit when things change (links, e-mail). Empty = the button shows "coming soon".
+// The ONLY file to edit when things change (links, e-mail). Empty = the button shows "coming soon".
 window.SITE = {
   download_url: "https://github.com/miluminaty/sentinela/releases/latest/download/Sentinela.exe",      // e.g. "https://github.com/<user>/sentinela/releases/latest/download/Sentinela.exe"
+  mac_url: "https://github.com/miluminaty/sentinela/releases/latest/download/Sentinela-Mac-AppleSilicon.zip",
+  mac_intel_url: "https://github.com/miluminaty/sentinela/releases/latest/download/Sentinela-Mac-Intel.zip",
+  mobile_url: "m/",          // the phone web app (installs from the site, no app store)
   download_size: "8,7 MB",
   version: "1.0.2",
   support_email: "mauromelox@gmail.com",       // e.g. "sentinela.ajuda@gmail.com"

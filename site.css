@@ -117,3 +117,9 @@ article:hover,.plan:hover{border-color:#3ef2d666;transform:translateY(-3px)}
   .js .shots figure{opacity:1;transform:none;transition:none}
   article,.plan{transition:none}
 }
+
+/* ---- download for every device ---- */
+.hide{display:none!important}
+.others{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:14px 0 4px;color:var(--mut);font-size:14px}
+.others a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none;font-weight:600}
+.others a:hover{border-color:var(--brand)}
