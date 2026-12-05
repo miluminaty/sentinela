@@ -366,3 +366,12 @@ apply(LANG);
 document.getElementById("lang")?.addEventListener("change", e => {
   LANG = e.target.value; try { localStorage.setItem("sentinela_lang", LANG); } catch (err) {} apply(LANG);
 });
+
+// gentle entrance for the app screenshots (CSS does nothing without the "js" class)
+(function () {
+  const figs = document.querySelectorAll(".shots figure");
+  if (!("IntersectionObserver" in window) || !figs.length) return;
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.15 });
+  figs.forEach(f => io.observe(f));
+})();

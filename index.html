@@ -10,7 +10,7 @@
 <meta name="description" content="Sentinela: descubra se o seu computador, iPhone ou Android foi espiado ou pirateado — e de onde veio o ataque. Tudo corre no seu computador.">
 <meta name="theme-color" content="#030607">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css?v=3">
+<link rel="stylesheet" href="site.css?v=4">
 <meta property="og:url" content="https://miluminaty.github.io/sentinela/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sentinela — Detect. Investigate. Protect.">
@@ -33,14 +33,41 @@
 </header>
 
 <main id="top">
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-pc" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M5 15v-2a7 7 0 0 1 14 0v2z"/><path d="M5 15h14v3.5a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM8 4.5l1.6 2.4M16 4.5l-1.6 2.4"/><circle cx="9.5" cy="11.5" r=".9" class="dot"/><circle cx="14.5" cy="11.5" r=".9" class="dot"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1.1" class="dot"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5M8 11h6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></symbol>
+  <symbol id="i-buoy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8L20 3M16.5 6.5l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 2.5h6M10 2.5v6L4.5 19a1.6 1.6 0 0 0 1.4 2.5h12.2a1.6 1.6 0 0 0 1.4-2.5L14 8.5v-6"/><path d="M7 15h10"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10.5" r="2.3"/></symbol>
+</svg>
 <section class="hero">
-  <img class="hero-logo" src="logo.svg" alt="Sentinela" width="120" height="120">
+ <div class="hero-text">
   <div class="tag">DETECT · INVESTIGATE · PROTECT</div>
   <h1 data-i="hero_h">Foi espiado ou pirateado? Descubra — e descubra de onde veio o ataque.</h1>
   <p class="lead" data-i="hero_p">O Sentinela analisa o seu computador, iPhone e Android como fazem os profissionais de segurança, explica tudo em linguagem simples e ajuda-o a proteger-se e a apresentar queixa.</p>
   <div class="ctas"><a class="btn primary" href="#download" data-i="cta_dl">Descarregar grátis para Windows</a><a class="btn" href="#plans" data-i="cta_plans">Ver planos</a></div>
   <div class="small" data-i="hero_note">Windows 10 e 11 · Mac em breve · iPhone e Android analisados a partir do computador</div>
-  <ul class="trust">
+ </div>
+ <div class="radar" aria-hidden="true">
+  <svg class="grid-r" viewBox="0 0 400 400"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="130"/><circle cx="200" cy="200" r="70"/><path d="M200 10v380M10 200h380"/>
+   <path class="trace" d="M282 128 Q 352 118 366 42" pathLength="1"/></svg>
+  <div class="sweep"></div>
+  <img class="core" src="logo.svg" alt="" width="84" height="84">
+  <span class="blip b1"><svg><use href="#i-pc"/></svg></span>
+  <span class="blip b2"><svg><use href="#i-phone"/></svg></span>
+  <span class="blip b3"><svg><use href="#i-android"/></svg></span>
+  <span class="blip b4"><svg><use href="#i-wifi"/></svg></span>
+  <span class="blip bad"></span>
+  <span class="origin"><svg><use href="#i-pin"/></svg></span>
+ </div>
+ <ul class="trust">
     <li data-i="trust1">🔒 Tudo corre no seu computador — nada sobre si é enviado</li>
     <li data-i="trust2">🧬 Listas de spyware da Amnistia Internacional, Citizen Lab e Kaspersky</li>
     <li data-i="trust3">🌐 7 línguas</li>
@@ -61,16 +88,16 @@
 <section id="features">
   <h2 data-i="feat_h">O que o Sentinela faz</h2>
   <div class="grid">
-    <article><div class="ic">🔍</div><h3 data-i="f1t">Análise profunda do computador</h3><p data-i="f1p"></p></article>
-    <article><div class="ic">📱</div><h3 data-i="f2t">iPhone: quem usou a câmara e o microfone</h3><p data-i="f2p"></p></article>
-    <article><div class="ic">🤖</div><h3 data-i="f3t">Android: apps espiãs escondidas</h3><p data-i="f3p"></p></article>
-    <article><div class="ic">📡</div><h3 data-i="f4t">O seu Wi-Fi e todos os aparelhos</h3><p data-i="f4p"></p></article>
-    <article><div class="ic">🗺️</div><h3 data-i="f5t">Rastrear o atacante</h3><p data-i="f5p"></p></article>
-    <article><div class="ic">🆘</div><h3 data-i="f6t">Conta pirateada? Recupere-a</h3><p data-i="f6p"></p></article>
-    <article><div class="ic">🛡️</div><h3 data-i="f7t">Todas as portas de entrada</h3><p data-i="f7p"></p></article>
-    <article><div class="ic">🚨</div><h3 data-i="f8t">Vigilância em tempo real</h3><p data-i="f8p"></p></article>
-    <article><div class="ic">🔑</div><h3 data-i="f9t">Palavras-passe roubadas</h3><p data-i="f9p"></p></article>
-    <article><div class="ic">🧪</div><h3 data-i="f10t">Prova que funciona</h3><p data-i="f10p"></p></article>
+    <article><div class="ic"><svg><use href="#i-scan"/></svg></div><h3 data-i="f1t">Análise profunda do computador</h3><p data-i="f1p"></p></article>
+    <article><div class="ic"><svg><use href="#i-phone"/></svg></div><h3 data-i="f2t">iPhone: quem usou a câmara e o microfone</h3><p data-i="f2p"></p></article>
+    <article><div class="ic"><svg><use href="#i-android"/></svg></div><h3 data-i="f3t">Android: apps espiãs escondidas</h3><p data-i="f3p"></p></article>
+    <article><div class="ic"><svg><use href="#i-wifi"/></svg></div><h3 data-i="f4t">O seu Wi-Fi e todos os aparelhos</h3><p data-i="f4p"></p></article>
+    <article><div class="ic"><svg><use href="#i-target"/></svg></div><h3 data-i="f5t">Rastrear o atacante</h3><p data-i="f5p"></p></article>
+    <article><div class="ic"><svg><use href="#i-buoy"/></svg></div><h3 data-i="f6t">Conta pirateada? Recupere-a</h3><p data-i="f6p"></p></article>
+    <article><div class="ic"><svg><use href="#i-shield"/></svg></div><h3 data-i="f7t">Todas as portas de entrada</h3><p data-i="f7p"></p></article>
+    <article><div class="ic"><svg><use href="#i-bell"/></svg></div><h3 data-i="f8t">Vigilância em tempo real</h3><p data-i="f8p"></p></article>
+    <article><div class="ic"><svg><use href="#i-key"/></svg></div><h3 data-i="f9t">Palavras-passe roubadas</h3><p data-i="f9p"></p></article>
+    <article><div class="ic"><svg><use href="#i-flask"/></svg></div><h3 data-i="f10t">Prova que funciona</h3><p data-i="f10p"></p></article>
   </div>
 </section>
 
@@ -139,7 +166,7 @@
   <div class="small mut" data-i="foot_note">O Sentinela não está associado à Apple, Google, Meta nem à Amnistia Internacional.</div>
   <div class="small mut">© 2026 Sentinela</div>
 </footer>
-<script src="config.js?v=3"></script>
-<script src="site.js?v=3"></script>
+<script src="config.js?v=4"></script>
+<script src="site.js?v=4"></script>
 </body>
 </html>
