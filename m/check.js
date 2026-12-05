@@ -8,6 +8,7 @@ const CK = {
 pt:{tab:"Check-up",h:"Check-up do telemóvel",p:"Responda às perguntas olhando para as definições do seu telemóvel. No fim vê o que está bem e o que corrigir. Demora 5 minutos.",
  rt_h:"🛡️ Proteção em tempo real",rt_p:"Bloqueia na hora as ligações do telemóvel a servidores conhecidos de espiões, burlas e vírus — em todas as apps, no Wi-Fi e nos dados móveis. As ligações ficam encriptadas: a rede Wi-Fi onde está não consegue ver nem desviar os sites que visita.",
  rt_btn:"Ativar proteção",rt_ios:["Toque em «Ativar proteção» e depois em «Permitir».","Abra Definições › «Perfil descarregado» (no topo) › Instalar.","Em Definições › Geral › VPN e gestão de dispositivos › DNS, escolha «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Se o iPhone mostrar «Transferir» em vez de «Permitir»: toque em Transferir, abra a app Ficheiros › Transferências e toque em «sentinela-dns». Depois siga o passo 2.",
  rt_and:["Abra Definições › Ligações (ou «Rede e Internet») › Mais definições › DNS privado.","Escolha «Nome do anfitrião do fornecedor de DNS privado».","Cole dns.quad9.net (botão em baixo) e toque em Guardar."],
  rt_copy:"Copiar dns.quad9.net",rt_copied:"Copiado ✓",rt_done:"Já ativei a proteção",
  rt_note:"Usa o Quad9, um serviço de segurança gratuito e sem fins lucrativos (Suíça) que não guarda o seu IP. Bloqueia servidores já conhecidos como perigosos; não vê dentro das apps e não esconde o seu IP (não é uma VPN de anonimato). Pode retirá-la quando quiser.",
@@ -40,6 +41,7 @@ pt:{tab:"Check-up",h:"Check-up do telemóvel",p:"Responda às perguntas olhando 
 en:{tab:"Check-up",h:"Phone check-up",p:"Answer the questions while looking at your phone's settings. At the end you'll see what's fine and what to fix. Takes 5 minutes.",
  rt_h:"🛡️ Real-time protection",rt_p:"Instantly blocks your phone's connections to known spyware, scam and malware servers — in every app, on Wi-Fi and mobile data. Lookups are encrypted: the Wi-Fi network you're on can't see or redirect the sites you visit.",
  rt_btn:"Turn on protection",rt_ios:["Tap «Turn on protection», then «Allow».","Open Settings › «Profile Downloaded» (at the top) › Install.","In Settings › General › VPN & Device Management › DNS, choose «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"If your iPhone shows «Download» instead of «Allow»: tap Download, open the Files app › Downloads and tap «sentinela-dns». Then follow step 2.",
  rt_and:["Open Settings › Connections (or «Network & internet») › More settings › Private DNS.","Choose «Private DNS provider hostname».","Paste dns.quad9.net (button below) and tap Save."],
  rt_copy:"Copy dns.quad9.net",rt_copied:"Copied ✓",rt_done:"I've turned the protection on",
  rt_note:"Uses Quad9, a free, non-profit security service (Switzerland) that doesn't store your IP. It blocks servers already known to be dangerous; it can't see inside apps and doesn't hide your IP (it's not an anonymity VPN). You can remove it at any time.",
@@ -72,6 +74,7 @@ en:{tab:"Check-up",h:"Phone check-up",p:"Answer the questions while looking at y
 es:{tab:"Revisión",h:"Revisión del móvil",p:"Responda mirando los ajustes de su móvil. Al final verá qué está bien y qué corregir. Son 5 minutos.",
  rt_h:"🛡️ Protección en tiempo real",rt_p:"Bloquea al instante las conexiones del móvil a servidores conocidos de espías, estafas y virus — en todas las apps, en Wi-Fi y datos móviles. Las consultas van cifradas: la red Wi-Fi donde está no puede ver ni desviar los sitios que visita.",
  rt_btn:"Activar protección",rt_ios:["Toque «Activar protección» y luego «Permitir».","Abra Ajustes › «Perfil descargado» (arriba) › Instalar.","En Ajustes › General › VPN y gestión de dispositivos › DNS, elija «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Si el iPhone muestra «Descargar» en vez de «Permitir»: toque Descargar, abra la app Archivos › Descargas y toque «sentinela-dns». Luego siga el paso 2.",
  rt_and:["Abra Ajustes › Conexiones (o «Redes e Internet») › Más ajustes › DNS privado.","Elija «Nombre de host del proveedor de DNS privado».","Pegue dns.quad9.net (botón de abajo) y toque Guardar."],
  rt_copy:"Copiar dns.quad9.net",rt_copied:"Copiado ✓",rt_done:"Ya activé la protección",
  rt_note:"Usa Quad9, un servicio de seguridad gratuito y sin ánimo de lucro (Suiza) que no guarda su IP. Bloquea servidores ya conocidos como peligrosos; no ve dentro de las apps ni oculta su IP (no es una VPN de anonimato). Puede quitarla cuando quiera.",
@@ -104,6 +107,7 @@ es:{tab:"Revisión",h:"Revisión del móvil",p:"Responda mirando los ajustes de 
 fr:{tab:"Check-up",h:"Check-up du téléphone",p:"Répondez en regardant les réglages de votre téléphone. À la fin, vous voyez ce qui va et ce qu'il faut corriger. 5 minutes.",
  rt_h:"🛡️ Protection en temps réel",rt_p:"Bloque immédiatement les connexions du téléphone vers les serveurs connus d'espions, d'arnaques et de virus — dans toutes les apps, en Wi-Fi et en données mobiles. Les requêtes sont chiffrées : le Wi-Fi où vous êtes ne peut ni voir ni détourner les sites que vous visitez.",
  rt_btn:"Activer la protection",rt_ios:["Touchez «Activer la protection» puis «Autoriser».","Ouvrez Réglages › «Profil téléchargé» (en haut) › Installer.","Dans Réglages › Général › VPN et gestion de l'appareil › DNS, choisissez «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Si l'iPhone affiche «Télécharger» au lieu d'«Autoriser» : touchez Télécharger, ouvrez l'app Fichiers › Téléchargements et touchez «sentinela-dns». Puis suivez l'étape 2.",
  rt_and:["Ouvrez Paramètres › Connexions (ou «Réseau et Internet») › Plus de paramètres › DNS privé.","Choisissez «Nom d'hôte du fournisseur DNS privé».","Collez dns.quad9.net (bouton ci-dessous) et touchez Enregistrer."],
  rt_copy:"Copier dns.quad9.net",rt_copied:"Copié ✓",rt_done:"J'ai activé la protection",
  rt_note:"Utilise Quad9, un service de sécurité gratuit et à but non lucratif (Suisse) qui ne garde pas votre IP. Il bloque les serveurs déjà connus comme dangereux ; il ne voit pas dans les apps et ne cache pas votre IP (ce n'est pas un VPN d'anonymat). Vous pouvez le retirer à tout moment.",
@@ -136,6 +140,7 @@ fr:{tab:"Check-up",h:"Check-up du téléphone",p:"Répondez en regardant les ré
 de:{tab:"Check-up",h:"Handy-Check-up",p:"Beantworten Sie die Fragen mit Blick in die Einstellungen Ihres Handys. Am Ende sehen Sie, was in Ordnung ist und was zu tun ist. Dauert 5 Minuten.",
  rt_h:"🛡️ Echtzeitschutz",rt_p:"Blockiert sofort die Verbindungen Ihres Handys zu bekannten Spionage-, Betrugs- und Virenservern — in allen Apps, im WLAN und mobil. Die Anfragen sind verschlüsselt: Das WLAN, in dem Sie sind, kann die besuchten Seiten weder sehen noch umleiten.",
  rt_btn:"Schutz einschalten",rt_ios:["Tippen Sie auf «Schutz einschalten» und dann auf «Zulassen».","Öffnen Sie Einstellungen › «Profil geladen» (oben) › Installieren.","Wählen Sie unter Einstellungen › Allgemein › VPN und Geräteverwaltung › DNS «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Zeigt das iPhone «Laden» statt «Zulassen»: Tippen Sie auf Laden, öffnen Sie die App Dateien › Downloads und tippen Sie auf «sentinela-dns». Dann weiter mit Schritt 2.",
  rt_and:["Öffnen Sie Einstellungen › Verbindungen (oder «Netzwerk & Internet») › Weitere Einstellungen › Privates DNS.","Wählen Sie «Hostname des privaten DNS-Anbieters».","Fügen Sie dns.quad9.net ein (Taste unten) und tippen Sie auf Speichern."],
  rt_copy:"dns.quad9.net kopieren",rt_copied:"Kopiert ✓",rt_done:"Ich habe den Schutz eingeschaltet",
  rt_note:"Nutzt Quad9, einen kostenlosen, gemeinnützigen Sicherheitsdienst (Schweiz), der Ihre IP nicht speichert. Er blockiert bereits als gefährlich bekannte Server; er sieht nicht in Apps hinein und verbirgt Ihre IP nicht (kein Anonymitäts-VPN). Sie können ihn jederzeit entfernen.",
@@ -168,6 +173,7 @@ de:{tab:"Check-up",h:"Handy-Check-up",p:"Beantworten Sie die Fragen mit Blick in
 it:{tab:"Check-up",h:"Check-up del telefono",p:"Rispondi guardando le impostazioni del telefono. Alla fine vedi cosa va bene e cosa correggere. Ci vogliono 5 minuti.",
  rt_h:"🛡️ Protezione in tempo reale",rt_p:"Blocca subito le connessioni del telefono verso server noti di spie, truffe e virus — in tutte le app, in Wi-Fi e con i dati mobili. Le richieste sono cifrate: la rete Wi-Fi in cui sei non può vedere né deviare i siti che visiti.",
  rt_btn:"Attiva la protezione",rt_ios:["Tocca «Attiva la protezione» e poi «Consenti».","Apri Impostazioni › «Profilo scaricato» (in alto) › Installa.","In Impostazioni › Generali › VPN e gestione dispositivi › DNS, scegli «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Se l'iPhone mostra «Scarica» invece di «Consenti»: tocca Scarica, apri l'app File › Download e tocca «sentinela-dns». Poi segui il passo 2.",
  rt_and:["Apri Impostazioni › Connessioni (o «Rete e Internet») › Altre impostazioni › DNS privato.","Scegli «Nome host del provider DNS privato».","Incolla dns.quad9.net (pulsante sotto) e tocca Salva."],
  rt_copy:"Copia dns.quad9.net",rt_copied:"Copiato ✓",rt_done:"Ho attivato la protezione",
  rt_note:"Usa Quad9, un servizio di sicurezza gratuito e senza scopo di lucro (Svizzera) che non conserva il tuo IP. Blocca i server già noti come pericolosi; non vede dentro le app e non nasconde il tuo IP (non è una VPN di anonimato). Puoi toglierla quando vuoi.",
@@ -200,6 +206,7 @@ it:{tab:"Check-up",h:"Check-up del telefono",p:"Rispondi guardando le impostazio
 nl:{tab:"Check-up",h:"Telefoon-check-up",p:"Beantwoord de vragen terwijl je in de instellingen van je telefoon kijkt. Aan het eind zie je wat goed is en wat je moet oplossen. Duurt 5 minuten.",
  rt_h:"🛡️ Realtime bescherming",rt_p:"Blokkeert meteen de verbindingen van je telefoon met bekende spionage-, oplichtings- en virusservers — in alle apps, op wifi en mobiele data. De opvragingen zijn versleuteld: het wifi-netwerk waarop je zit kan de sites die je bezoekt niet zien of omleiden.",
  rt_btn:"Bescherming aanzetten",rt_ios:["Tik op «Bescherming aanzetten» en dan op «Sta toe».","Open Instellingen › «Profiel gedownload» (bovenaan) › Installeer.","Kies bij Instellingen › Algemeen › VPN en apparaatbeheer › DNS «Sentinela DNS (Quad9)»."],
+ rt_ios_alt:"Toont je iPhone «Download» in plaats van «Sta toe»: tik op Download, open de app Bestanden › Downloads en tik op «sentinela-dns». Volg dan stap 2.",
  rt_and:["Open Instellingen › Verbindingen (of «Netwerk en internet») › Meer instellingen › Privé-DNS.","Kies «Hostnaam van privé-DNS-provider».","Plak dns.quad9.net (knop hieronder) en tik op Opslaan."],
  rt_copy:"dns.quad9.net kopiëren",rt_copied:"Gekopieerd ✓",rt_done:"Ik heb de bescherming aangezet",
  rt_note:"Gebruikt Quad9, een gratis beveiligingsdienst zonder winstoogmerk (Zwitserland) die je IP niet bewaart. Het blokkeert servers die al als gevaarlijk bekend zijn; het kijkt niet in apps en verbergt je IP niet (geen anonimiteits-VPN). Je kunt het altijd weer verwijderen.",
@@ -249,7 +256,7 @@ function renderProtect() {
   c.append(seg(plat, [["ios", ck("ios")], ["android", ck("android")]], v => { plat = v; store.set("ckPlat", v); renderAll(); }));
   const ol = el("ol", "rtsteps"); (plat === "ios" ? ck("rt_ios") : ck("rt_and")).forEach(t => ol.append(el("li", null, t)));
   if (plat === "ios") {
-    const a = el("a", "btn primary big", ck("rt_btn")); a.href = "sentinela-dns.mobileconfig"; c.append(a, ol);
+    const a = el("a", "btn primary big", ck("rt_btn")); a.href = "sentinela-dns.mobileconfig"; c.append(a, ol, el("p", "mut small", ck("rt_ios_alt")));
   } else {
     c.append(ol);
     const b = el("button", "btn primary big", ck("rt_copy"));
