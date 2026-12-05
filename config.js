@@ -2,7 +2,7 @@
 window.SITE = {
   download_url: "https://github.com/miluminaty/sentinela/releases/latest/download/Sentinela.exe",      // e.g. "https://github.com/<user>/sentinela/releases/latest/download/Sentinela.exe"
   download_size: "8,7 MB",
-  version: "1.0.1",
+  version: "1.0.2",
   support_email: "mauromelox@gmail.com",       // e.g. "sentinela.ajuda@gmail.com"
   seller: {                  // REQUIRED by EU law on the legal pages — fill in before selling
     name: "Mauro Melo",      //   your full name (or company name)
