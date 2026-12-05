@@ -3,7 +3,7 @@
 // built by tools/build_mobile.py. Only the interface words below are written here.
 "use strict";
 const UI = {
- pt:{title:"Sentinela no telemóvel",sub:"Feche as portas por onde entram espiões e piratas no seu iPhone ou Android — passo a passo, de graça.",
+ pt:{ios_code:"O iPhone não deixa marcar códigos com * e # a partir de uma página. O código {c} foi copiado: abra a app Telefone › Teclado, escreva {c} e toque no botão verde de ligar.",title:"Sentinela no telemóvel",sub:"Feche as portas por onde entram espiões e piratas no seu iPhone ou Android — passo a passo, de graça.",
   done_of:"{a} de {b} proteções feitas",all:"Todas",g_phone:"Telemóvel",g_account:"Contas",g_home:"Casa e Wi-Fi",g_pc:"Computador",
   how:"Como funciona",signs:"Sinais de alarme",protect:"Como se proteger — marque o que já fez",
   tab_prot:"Proteger",tab_sos:"Conta pirateada",tab_stolen:"Roubado",tab_pc:"Análise completa",
@@ -18,7 +18,7 @@ const UI = {
   webview:"Está dentro do Instagram, Facebook ou TikTok, que não deixam instalar apps. Toque em ⋯ ou ⋮ e escolha «Abrir no navegador» (Safari ou Chrome). Depois toque em «Instalar».",
   other:"No menu do navegador (⋮ ou Partilhar), escolha «Instalar app» ou «Adicionar ao ecrã principal».",
   privacy:"🔒 Tudo fica neste telemóvel. Nada é enviado."},
- en:{title:"Sentinela on your phone",sub:"Close the doors spies and hackers use to get into your iPhone or Android — step by step, for free.",
+ en:{ios_code:"iPhone doesn't let web pages dial codes with * and #. The code {c} has been copied: open the Phone app › Keypad, type {c} and tap the green call button.",title:"Sentinela on your phone",sub:"Close the doors spies and hackers use to get into your iPhone or Android — step by step, for free.",
   done_of:"{a} of {b} protections done",all:"All",g_phone:"Phone",g_account:"Accounts",g_home:"Home & Wi-Fi",g_pc:"Computer",
   how:"How it works",signs:"Warning signs",protect:"How to protect yourself — tick what you've done",
   tab_prot:"Protect",tab_sos:"Hacked account",tab_stolen:"Stolen",tab_pc:"Full scan",
@@ -33,7 +33,7 @@ const UI = {
   webview:"You're inside Instagram, Facebook or TikTok, which can't install apps. Tap ⋯ or ⋮ and choose «Open in browser» (Safari or Chrome). Then tap «Install».",
   other:"In the browser menu (⋮ or Share), choose «Install app» or «Add to Home Screen».",
   privacy:"🔒 Everything stays on this phone. Nothing is sent."},
- es:{title:"Sentinela en el móvil",sub:"Cierre las puertas por las que entran espías y piratas en su iPhone o Android — paso a paso y gratis.",
+ es:{ios_code:"El iPhone no deja marcar códigos con * y # desde una página. Se ha copiado el código {c}: abra la app Teléfono › Teclado, escriba {c} y toque el botón verde de llamar.",title:"Sentinela en el móvil",sub:"Cierre las puertas por las que entran espías y piratas en su iPhone o Android — paso a paso y gratis.",
   done_of:"{a} de {b} protecciones hechas",all:"Todas",g_phone:"Móvil",g_account:"Cuentas",g_home:"Casa y Wi-Fi",g_pc:"Ordenador",
   how:"Cómo funciona",signs:"Señales de alarma",protect:"Cómo protegerse — marque lo que ya hizo",
   tab_prot:"Proteger",tab_sos:"Cuenta pirateada",tab_stolen:"Robado",tab_pc:"Análisis completo",
@@ -48,7 +48,7 @@ const UI = {
   webview:"Está dentro de Instagram, Facebook o TikTok, que no permiten instalar apps. Toque ⋯ o ⋮ y elija «Abrir en el navegador» (Safari o Chrome). Luego toque «Instalar».",
   other:"En el menú del navegador (⋮ o Compartir), elija «Instalar app» o «Añadir a pantalla de inicio».",
   privacy:"🔒 Todo se queda en este móvil. No se envía nada."},
- fr:{title:"Sentinela sur le téléphone",sub:"Fermez les portes par lesquelles espions et pirates entrent dans votre iPhone ou Android — étape par étape, gratuitement.",
+ fr:{ios_code:"L'iPhone ne permet pas de composer des codes avec * et # depuis une page. Le code {c} a été copié : ouvrez l'app Téléphone › Clavier, tapez {c} et touchez le bouton vert d'appel.",title:"Sentinela sur le téléphone",sub:"Fermez les portes par lesquelles espions et pirates entrent dans votre iPhone ou Android — étape par étape, gratuitement.",
   done_of:"{a} sur {b} protections faites",all:"Toutes",g_phone:"Téléphone",g_account:"Comptes",g_home:"Maison et Wi-Fi",g_pc:"Ordinateur",
   how:"Comment ça marche",signs:"Signes d'alerte",protect:"Comment vous protéger — cochez ce que vous avez fait",
   tab_prot:"Protéger",tab_sos:"Compte piraté",tab_stolen:"Volé",tab_pc:"Analyse complète",
@@ -63,7 +63,7 @@ const UI = {
   webview:"Vous êtes dans Instagram, Facebook ou TikTok, qui ne permettent pas d'installer des apps. Touchez ⋯ ou ⋮ et choisissez «Ouvrir dans le navigateur» (Safari ou Chrome). Puis touchez «Installer».",
   other:"Dans le menu du navigateur (⋮ ou Partager), choisissez «Installer l'application» ou «Ajouter à l'écran d'accueil».",
   privacy:"🔒 Tout reste sur ce téléphone. Rien n'est envoyé."},
- de:{title:"Sentinela auf dem Handy",sub:"Schließen Sie die Türen, durch die Spione und Hacker in Ihr iPhone oder Android kommen — Schritt für Schritt, kostenlos.",
+ de:{ios_code:"Das iPhone erlaubt Webseiten nicht, Codes mit * und # zu wählen. Der Code {c} wurde kopiert: Öffnen Sie Telefon › Ziffernblock, geben Sie {c} ein und tippen Sie auf die grüne Anruftaste.",title:"Sentinela auf dem Handy",sub:"Schließen Sie die Türen, durch die Spione und Hacker in Ihr iPhone oder Android kommen — Schritt für Schritt, kostenlos.",
   done_of:"{a} von {b} Schutzmaßnahmen erledigt",all:"Alle",g_phone:"Handy",g_account:"Konten",g_home:"Zuhause & WLAN",g_pc:"Computer",
   how:"So funktioniert es",signs:"Warnzeichen",protect:"So schützen Sie sich — haken Sie ab, was erledigt ist",
   tab_prot:"Schützen",tab_sos:"Konto gehackt",tab_stolen:"Gestohlen",tab_pc:"Vollanalyse",
@@ -78,7 +78,7 @@ const UI = {
   webview:"Sie sind in Instagram, Facebook oder TikTok, dort lassen sich keine Apps installieren. Tippen Sie auf ⋯ oder ⋮ und wählen Sie «Im Browser öffnen» (Safari oder Chrome). Dann auf «Installieren».",
   other:"Wählen Sie im Browser-Menü (⋮ oder Teilen) «App installieren» oder «Zum Startbildschirm hinzufügen».",
   privacy:"🔒 Alles bleibt auf diesem Handy. Nichts wird gesendet."},
- it:{title:"Sentinela sul telefono",sub:"Chiudi le porte da cui spie e pirati entrano nel tuo iPhone o Android — passo dopo passo, gratis.",
+ it:{ios_code:"L'iPhone non permette di comporre codici con * e # da una pagina. Il codice {c} è stato copiato: apri l'app Telefono › Tastierino, digita {c} e tocca il pulsante verde di chiamata.",title:"Sentinela sul telefono",sub:"Chiudi le porte da cui spie e pirati entrano nel tuo iPhone o Android — passo dopo passo, gratis.",
   done_of:"{a} di {b} protezioni fatte",all:"Tutte",g_phone:"Telefono",g_account:"Account",g_home:"Casa e Wi-Fi",g_pc:"Computer",
   how:"Come funziona",signs:"Segnali d'allarme",protect:"Come proteggerti — spunta ciò che hai fatto",
   tab_prot:"Proteggi",tab_sos:"Account violato",tab_stolen:"Rubato",tab_pc:"Analisi completa",
@@ -93,7 +93,7 @@ const UI = {
   webview:"Sei dentro Instagram, Facebook o TikTok, che non permettono di installare app. Tocca ⋯ o ⋮ e scegli «Apri nel browser» (Safari o Chrome). Poi tocca «Installa».",
   other:"Nel menu del browser (⋮ o Condividi), scegli «Installa app» o «Aggiungi a schermata Home».",
   privacy:"🔒 Tutto resta su questo telefono. Non viene inviato nulla."},
- nl:{title:"Sentinela op je telefoon",sub:"Sluit de deuren waarlangs spionnen en hackers je iPhone of Android binnenkomen — stap voor stap, gratis.",
+ nl:{ios_code:"Een iPhone laat webpagina's geen codes met * en # bellen. De code {c} is gekopieerd: open de Telefoon-app › Toetsen, typ {c} en tik op de groene belknop.",title:"Sentinela op je telefoon",sub:"Sluit de deuren waarlangs spionnen en hackers je iPhone of Android binnenkomen — stap voor stap, gratis.",
   done_of:"{a} van {b} beschermingen gedaan",all:"Alle",g_phone:"Telefoon",g_account:"Accounts",g_home:"Thuis & wifi",g_pc:"Computer",
   how:"Hoe het werkt",signs:"Alarmsignalen",protect:"Zo bescherm je je — vink af wat je gedaan hebt",
   tab_prot:"Beschermen",tab_sos:"Account gehackt",tab_stolen:"Gestolen",tab_pc:"Volledige scan",
@@ -273,6 +273,16 @@ $("#installBtn").onclick = async () => {
   if (deferred) { deferred.prompt(); const c = await deferred.userChoice; deferred = null; if (c.outcome === "accepted") $("#install").classList.add("hide"); return; }
   sheet(isIOS ? u("ios") : u("other"));
 };
+// iPhone blocks tel: links containing * or # from web pages: copy the code and explain how to dial it
+document.addEventListener("click", e => {
+  const a = e.target.closest && e.target.closest('a[href^="tel:"]');
+  if (!a || !isIOS) return;
+  const code = decodeURIComponent(a.getAttribute("href").slice(4));
+  if (!/[*#]/.test(code)) return;
+  e.preventDefault();
+  try { navigator.clipboard.writeText(code); } catch (x) {}
+  sheet(u("ios_code").replace(/\{c\}/g, code));
+});
 addEventListener("appinstalled", () => $("#install").classList.add("hide"));
 if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 
